@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Loft Space</title>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="logo">
+                <p>LoftSpace</p>
+            </div>
+            <div class="burger-menu" id="burgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="nav-container" id="navContainer">
+                <ul class="nav">
+                    <li><a href="">О нас</a></li>
+                    <li><a href="">Каталог</a></li>
+                    <li><a href="">Проекты</a></li>
+                    <li><a href="">Фотогаллерея</a></li>
+                    <li><a href="">Отзывы</a></li>
+                    <li><a href="">Новости</a></li>
+                    <li><a href="">Контакты</a></li>
+                </ul>
+                <div class="mobile-contact">
+                    <p>+7 (843) 366 17 60</p>
+                    <button class="report-btn nf">ОСТАВИТЬ ЗАЯВКУ</button>
+                </div>
+            </nav>
+            <div class="contact-report desktop-contact">
+                <p>+7 (843) 366 17 60</p>
+                <button class="report-btn nf">ОСТАВИТЬ ЗАЯВКУ</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="welcome-screen">
+                <h1>ОТ МЕЧТЫ <br> К РЕАЛЬНОСТИ <br> С LOFTSPACE</h1>
+                <div class="welcome-carusel">
+                    <button class="welcome-btn">ВЫБРАТЬ ДОМ</button>
+                    <img class="slider-image" src="img/slider_1.png" alt="slide">
+
+                </div>
+                <div class="controller">
+                    <div class="swith">
+                        <button class="prev-btn">
+                            <img src="img/arrow_1.png" alt="prev">
+                        </button>
+                        <button class="next-btn">
+                            <img src="img/arrow_2.png" alt="next">
+                        </button>
+                    </div>
+                    <div class="slider-track">
+                        <h4>01</h4>
+                        <input type="range" min="0" max="2" step="1" value="0" class="slider-range" id="sliderRange">
+                        <div class="slider-progress"></div>
+                        <h4>03</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="discription-screen">
+                <img class="discription-img" src="img/discription_1.png" alt="">
+                <div class="info-block">
+                    <h2>LOFTSPACE</h2>
+                    <p>Это уникальная компания, основанная в 2015 году <br> в Казани, специализирующаяся на
+                        строительстве <br> домов в стиле лофт. <br>Компания предлагает полный спектр услуг по
+                        проектированию, строительству и отделке лофтов, а также осуществляет продажу готовых домов и
+                        земельных участков с возможностью строительства. </p>
+                    <p>Все проекты разрабатываются опытными архитекторами и дизайнерами, которые учитывают <br>все
+                        пожелания клиентов и особенности участка.</p>
+                    <button class="nf">ПОДРОБНЕЕ</button>
+                </div>
+                <div class="discription-cards ">
+                    <div class="discription-card info-card">
+                        <img class="icon" src="img/card_1.png" alt="">
+                        <div class="discription-text">
+                            <h3>1000+</h3>
+                            <p>Успешно реализованных проектов домов в стиле лофт</p>
+                        </div>
+                    </div>
+                    <div class="discription-card info-card">
+                        <img src="img/card_2.png" alt="">
+                        <div class="discription-text">
+                            <h3>МАТЕРИАЛЫ</h3>
+                            <p>Используем экологически чистые материалы при строительстве</p>
+                        </div>
+                    </div>
+                    <div class="discription-card info-card">
+                        <img src="img/card_3.png" alt="">
+                        <div class="discription-text">
+                            <h3>10 ЛЕТ</h3>
+                            <p>Гарантия на все виды работ и материалы</p>
+                        </div>
+                    </div>
+                    <div class="discription-card info-card">
+                        <img src="img/card_4.png" alt="">
+                        <div class="discription-text">
+                            <h3>ОПЫТ</h3>
+                            <p>Персонал с опытом работы более 5 лет в сфере строительства</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="popular-project">
+                <h2>ПОПУЛЯРНЫЕ ПРОЕКТЫ</h2>
+                <div class="project-carusel">
+                    <div class="project">
+                        <img src="img/popular_1.png" alt="">
+                        <div class="project-info">
+                            <h3>loft barn-33</h3>
+                            <div class="project-text">
+                                <p>От <span>9 800 000</span> руб</p>
+                                <p>Площадь <span>133 кв.м</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="img/popular_2.png" alt="">
+                        <div class="project-info">
+                            <h3>loft h-47</h3>
+                            <div class="project-text">
+                                <p>От <span>5 650 000</span> руб</p>
+                                <p>Площадь <span>47 кв.м</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="img/popular_3.png" alt="">
+                        <div class="project-info">
+                            <h3>loft lato-1</h3>
+                            <div class="project-text">
+                                <p>От <span>7 500 000</span> руб</p>
+                                <p>Площадь <span>56 кв.м</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="img/popular_4.png" alt="">
+                        <div class="project-info">
+                            <h3>loft lato-2</h3>
+                            <div class="project-text">
+                                <p>От <span>6 800 000</span> руб</p>
+                                <p>Площадь <span>46 кв.м</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="project-btn">СМОТРЕТЬ ЕЩЁ</button>
+            </div>
+            <div class="steps-work">
+                <h2>ЭТАПЫ РАБОТЫ С НАМИ</h2>
+                <div class="info-cards">
+                    <div class="info-card steps">
+                        <h3 class="card-number nf">01</h3>
+                        <h3 class="card-title">ЗАКЛЮЧЕНИЕ ДОГОВОРА</h3>
+                        <p>Обсудим проект и подпишем бумаги с фиксированной ценой.</p>
+                    </div>
+                    <div class="info-card steps">
+                        <h3 class="card-number nf">02</h3>
+                        <h3 class="card-title">ИЗГОТОВЛЕНИЕ ДОМА</h3>
+                        <p>За 60 дней соберем дом на нашем производстве.</p>
+                    </div>
+                    <div class="info-card steps">
+                        <h3 class="card-number nf">03</h3>
+                        <h3 class="card-title">МОНТАЖ НА УЧАСТКЕ</h3>
+                        <p>Наши рабочие за сутки установят дом на участке.</p>
+                    </div>
+                    <div class="info-card steps">
+                        <h3 class="card-number nf">04</h3>
+                        <h3 class="card-title">ПРИЕМ РАБОТЫ</h3>
+                        <p>Подписание акта приема работ по каждому этапу строительства.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="photo-gallery">
+                <h2>ФОТОГАЛЕРЕЯ</h2>
+                <div class="gallery-carusel">
+                    <img src="img/gallery_1.png" alt="">
+                    <img src="img/gallery_2.png" alt="">
+                    <img src="img/gallery_3.png" alt="">
+                </div>
+            </div>
+            <div class="reviews">
+                <h2>ОТЗЫВЫ</h2>
+                <div class="review">
+                    <div class="review-imgs">
+                        <img src="img/review_1.png" alt="">
+                        <img src="img/review_2.png" alt="">
+                    </div>
+                    <div class="review-info">
+                        <div class="review-info-comment">
+                            <div class="review-info-profil">
+                                <img class="avatar" src="img/avatar_1.png" alt="">
+                                <p class="nf">АНДРЕЙ МОТОВИЛОВ</p>
+                            </div>
+                            <p>Я обратился в LoftSpace, чтобы построить дом для своей семьи, и они превзошли все мои
+                                ожидания. Проект был разработан с учетом всех наших потребностей и пожеланий, а
+                                строительство прошло быстро и без проблем. Мы очень довольны результатом, спасибо!</p>
+                        </div>
+                        <div class="review-info-object">
+                            <p>Проект:<span class="under">Loft Barn-56</span></p>
+                            <p>Площадь:<span>156кв. м</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class=" review review-screen">
+                    <div class="review-info">
+                        <div class="review-info-comment">
+                            <div class="review-info-profil">
+                                <img class="avatar" src="img/avatar_2.png" alt="">
+                                <p class="nf">МАРИЯ СЕЛЕВАНОВА</p>
+                            </div>
+                            <p>Я очень довольна своим новым домом. Все мои пожелания были учтены, и дом получился именно
+                                таким, как я хотела. Качество работы на высоком уровне, а сотрудники компании всегда
+                                готовы помочь и ответить на любые вопросы.</p>
+                        </div>
+                        <div class="review-info-object">
+                            <p>Проект:<span class="under">Loft H-78</span></p>
+                            <p>Площадь:<span>178кв. м</span></p>
+                        </div>
+                    </div>
+                    <div class="review-imgs">
+                        <img src="img/review_3.png" alt="">
+                        <img src="img/review_4.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="news-screen">
+                <h2>НОВОСТИ</h2>
+                <div class="news-cards">
+                    <div class="news-card">
+                        <img src="img/news_1.png" alt="">
+                        <div class="news-card-text">
+                            <p>Компания провела благотворительную акцию, <br> в ходе которой были построены дома для
+                                малоимущих семей в разных регионах России.</p>
+                            <img class="news-arrow" src="img/news-arrow.png" alt="">
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <img src="img/news_2.png" alt="">
+                        <div class="news-card-text">
+                            <p>LoftSpace представила новый проект <br>“Лофт-эко”, который сочетает в себе экологичность
+                                и лофт-стиль.</p>
+                            <img class="news-arrow" src="img/news-arrow.png" alt="">
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <img class="" src="img/news_3.png" alt="">
+                        <div class="news-card-text">
+                            <p>Компания разработала уникальную систему вентиляции, которая обеспечивает оптимальный
+                                микроклимат и снижает затраты на отопление.</p>
+                            <img class="news-arrow" src="img/news-arrow.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="where-screen">
+                <div class="map-img">
+                    <img src="img/map_1.png" alt="">
+                </div>
+                <div class="how-find">
+                    <h2>КАК НАС НАЙТИ</h2>
+                    <div class="map-info-comment">
+                        <div class="map-info-profil">
+                            <div class="map-points">
+                                <div class="map-point">
+                                    <img src="img/icon_1.png" alt="">
+                                    <div class="map-point-text">
+                                        <p class="point-title">Головной офис:</p>
+                                        <p>Г. Казань, ул. Островского 98, офис 202</p>
+                                    </div>
+                                </div>
+                                <div class="map-point">
+                                    <img src="img/icon_2.png" alt="">
+                                    <div class="map-point-text">
+                                        <p class="point-title">Электронная почта:</p>
+                                        <p>loft-spacehouse@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="map-info-ask">
+                                <h3>ОСТАЛИСЬ ВОПРОСЫ?</h3>
+                                <p>Заполните заявку, мы вам перезоним <br>в течении 30 минут и ответим на все
+                                    <br>интерисующие вопросы.
+                                </p>
+                            </div>
+                        </div>
+                        <button class="nf">ОСТАВИТЬ ЗАЯВКУ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="logo-block">
+                <p class="logo">LoftSpace</p>
+                <p>&#169 Все права защищены</p>
+                <a href="">Политика конфедициальности</a>
+            </div>
+            <div class="footer-nav">
+                <ul class="footer-nav-list">
+                    <li>
+                        <h3>О нашей компании</h3>
+                    </li>
+                    <li>
+                        <h3>Проекты</h3>
+                    </li>
+                    <li>
+                        <h3>Каталог</h3>
+                    </li>
+                    <li>
+                        <h3>Новости</h3>
+                    </li>
+                    <li>
+                        <h3>Отзывы</h3>
+                    </li>
+                    <li>
+                        <h3>Фотогаллерея</h3>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-projects">
+                <ul class="footer-nav-list">
+                    <li>
+                        <h3>Loft barn-33</h3>
+                    </li>
+                    <li>
+                        <h3>Loft barn-29</h3>
+                    </li>
+                    <li>
+                        <h3>Loft lato-1</h3>
+                    </li>
+                    <li>
+                        <h3>Loft lato-2</h3>
+                    </li>
+                    <li>
+                        <h3>Loft h-47</h3>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <div class="footer-contact-text">
+                    <h3>Контакты</h3>
+                    <div class="contact contact-number">
+                        <img src="img/icons_4.png" alt="">
+                        <p>+7 (843) 366 17 60</p>
+                    </div>
+                    <div class="contact contact-adress">
+                        <img src="img/icons_5.png" alt="">
+                        <p>г. Казань, ул. Оствовского 98, офис 202</p>
+                    </div>
+                    <div class="contact contact-email">
+                        <img src="img/icons_6.png" alt="">
+                        <p>loft-spacehouse@gmail.com</p>
+                    </div>
+                </div>
+                <div class="social-media">
+                    <img src="img/icons_1.png" alt="">
+                    <img src="img/icons_2.png" alt="">
+                    <img src="img/icons_3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">×</button>
+            <div class="modal-content" id="modalContent">
+                <div class="modal-form">
+                    <h2>ЗАЯВКА НА ЗВОНОК</h2>
+                    <p>Заполните заявку, мы вам перезвоним в течении 30 минут и ответим на все интересующие вопросы.</p>
+                    <form id="applicationForm">
+                        <div class="input">
+                            <input type="text" placeholder="Как вас зовут?" required>
+                            <input type="tel" placeholder="Ваш телефон" required>
+                        </div>
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            <span>Я согласен на обработку персональных данных</span>
+                        </label>
+                        <button type="submit" class="submit-btn">ОСТАВИТЬ ЗАЯВКУ</button>
+                    </form>
+                </div>
+                <div class="modal-success" style="display: none;">
+                    <h2>ВАША ЗАЯВКА ПРИНЯТА!</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+
+<script src="script.js"></script>
